@@ -1,0 +1,6 @@
+{
+  "name": "Family & Friends English",
+  "description": "Interactive English practice app based on Family and Friends 1 and 2 textbooks with click-to-answer quizzes, symbol-based visual learning, and AI study coach.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
